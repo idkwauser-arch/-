@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background-color: #04030a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  color: #f4f1ea;
+  background-color: #04030a;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #f4e3b2;
+  color: #150f28;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #04030a;
+}
+::-webkit-scrollbar-thumb {
+  background: #2c1a52;
+  border-radius: 999px;
+}
+
+:focus-visible {
+  outline-offset: 3px;
+}
+
+/* keep canvas content behind DOM text/UI at all times */
+canvas {
+  touch-action: pan-y;
+}
